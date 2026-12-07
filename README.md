@@ -1,81 +1,52 @@
-# Frontend UI Intern Task - Density Exchange
+# Density Exchange: Animated Landing Page
 
-This project is a part of the application for the Frontend UI Intern position at Density Exchange. The goal of this project is to develop a webpage with animation based on a provided design using Next.js and the chosen CSS library (Tailwind CSS, SCSS or Material-UI).
+> An animated, responsive webpage for a crypto trading platform, built from a Dribbble design as a frontend take-home assignment.
 
-## Project Overview
+**Status:** Completed (Oct 2023) · **Stack:** Next.js, React, SCSS, Framer Motion, GSAP
+**Live:** [density-exchangee.vercel.app](https://density-exchangee.vercel.app/)
 
-Density Exchange is a premier trading platform for cryptocurrencies, and this project aims to create a visually appealing and functional webpage to enhance the user experience.
+## About
 
-## Tech Stack
+Density Exchange asked for a webpage with animation, built from a given design with Next.js and a CSS library of choice. I recreated the [Ahead app redesign concept](https://dribbble.com/shots/19807069-Ahead-app-redesign-concept) in SCSS and added scroll-triggered and entrance animations with Framer Motion and GSAP.
 
-- **Frontend Framework:** Next.js
-- **CSS Library:** [SCSS](https://sass-lang.com/) 
-- **Animation Library:** Framer Motion
+## Highlights
 
-## Features
+- Pixel-close recreation of the design, responsive across screen sizes.
+- Entrance and scroll-triggered animations (Framer Motion, GSAP, react-intersection-observer).
+- Components split into reusable pieces and page-level containers.
 
-- Replicated the design from [Dribbble - Ahead App Redesign Concept](https://dribbble.com/shots/19807069-Ahead-app-redesign-concept) with animations.
-- Utilized Next.js for building the project, providing server-side rendering capabilities and optimized performance.
-- Leveraged SCSS (or Material-UI) for styling the components, ensuring a responsive and visually appealing UI.
-- Employed Framer for animation effects to enhance user engagement.
+## Tech stack
 
-## Project Structure
+| Layer | Tools |
+|---|---|
+| Framework | Next.js, React |
+| Styling | SCSS, self-hosted fonts |
+| Animation | Framer Motion, GSAP |
+| Hosting | Vercel |
 
-The project is organized as follows:
+## Getting started
 
-- `src/`: Contains the main application code.
-  - `app/`: Includes the Next.js pages for the application.
-  - `assets/`: Contains static assets like images and fonts.
-  - `components/`: Contains reusable React components.
-  - `constants/`: Contains application-wide constants.
-  - `containers/`: Contains container components.
-  - `utils/`: Contains utility functions and helper files.
-- `public/`: Contains static assets like images and fonts.
+```bash
+git clone https://github.com/prashant-software-developer/density-exchange.git
+cd density-exchange
+npm install
+npm run dev     # http://localhost:3000
+```
 
-## Getting Started
+## Project structure
 
-1. Clone this repository to your local machine.
+```text
+src/app/          Next.js pages
+src/components/   reusable components
+src/containers/   page sections
+src/constants/    content and constants
+src/assets/       images and fonts
+```
 
-   ```bash
-   git clone https://github.com/devprashantt/density-exchange
-   ```
+## License
 
-2. Install the project dependencies.
+MIT, see [LICENSE](LICENSE).
 
-   ```bash
-   npm install
-   ```
+---
 
-3. Start the development server.
-
-   ```bash
-   npm run dev
-   ```
-
-4. The application will be running at `http://localhost:3000`.
-
-## Deployment
-
-The project has been deployed on [Netlify/Vercel](https://density-exchangee.vercel.app/) for easy access and review.
-
-## Evaluation Criteria
-
-The project is evaluated based on the following criteria:
-
-1. Quality of the UI/UX design.
-2. Code quality and organization.
-3. Effective use of Next.js features.
-4. Responsiveness and visual appeal.
-5. Animation implementation using GreenSock.
-
-## Contact Information
-
-If you have any questions or need further information, please feel free to contact me:
-
-- Email: prashantkumarsingh.work@gmail.com
-- LinkedIn: https://www.linkedin.com/in/devprashantt/
-
-Thank you for considering my application. I look forward to your feedback and evaluation.
-
-Best regards,
-Prashant Kumar Singh
+<sub>Built by [Prashant Kumar Singh](https://prashantworks.com) · [GitHub](https://github.com/prashant-software-developer) · [LinkedIn](https://www.linkedin.com/in/prashant-product-engineer)</sub>
